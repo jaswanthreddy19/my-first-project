@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <script>
+    // Protect page
+    if (!localStorage.getItem("login")) {
+        window.location.href = "login.html";
+    }
+    </script>
+</head>
+<body>
+
+<header>
+    <img src="https://i.pravatar.cc/150" 
+    style="border-radius:50%; display:block; margin:auto;">
+    
+    <h1 class="fade-in">👤 Jaswanth Reddy</h1>
+    <p class="fade-in">💼 Web Developer | Student</p>
+</header>
+
+<section class="card slide-in">
+    <h2>👤 About Me</h2>
+    <p>I am a passionate web developer who loves creating modern websites.</p>
+</section>
+
+<section class="card slide-in">
+    <h2>💼 Skills</h2>
+    <ul>
+        <li>HTML ⭐⭐⭐⭐</li>
+        <li>CSS ⭐⭐⭐⭐</li>
+        <li>JavaScript ⭐⭐⭐</li>
+    </ul>
+</section>
+
+<section class="card slide-in">
+    <h2>📂 Projects</h2>
+    <p>✔ Login System</p>
+    <p>✔ Portfolio Website</p>
+    <p>✔ Image Gallery</p>
+</section>
+
+<section class="card slide-in">
+    <h2>📧 Contact</h2>
+    <p>Email: jaswanth@example.com</p>
+    <p>Phone: +91 9876543210</p>
+</section>
+
+<button onclick="logout()" class="logout-btn">🚪 Logout</button>
+
+<script src="script.js"></script>
+</body>
+</html>
